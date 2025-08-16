@@ -1,0 +1,48 @@
+{
+    "project_info": {
+        "project_number": "852847445262",
+        "firebase_url": "https://zone-lone-default-rtdb.asia-southeast1.firebasedatabase.app",
+        "project_id": "zone-lone",
+        "storage_bucket": "zone-lone.appspot.com"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:852847445262:android:e0831ade67d514ff47c35f",
+                "android_client_info": {
+                    "package_name": "edu.bluejack24_1.zonelone"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "852847445262-3i8ge52igkftar4fl986bfpcmnfoncln.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "edu.bluejack24_1.zonelone",
+                        "certificate_hash": "4dd1a978ab0993522e6ca37375dcefa0d67ea776"
+                    }
+                },
+                {
+                    "client_id": "852847445262-51f64t4s33s7jeuc6uu07t6p8o905kvq.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyCq-87RULOlncoUynjuZrAUUNTmkuCtUaA"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "852847445262-51f64t4s33s7jeuc6uu07t6p8o905kvq.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}

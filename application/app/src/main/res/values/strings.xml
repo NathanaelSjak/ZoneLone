@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name" translatable="false">Zone Lone</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="story">Story</string>
+    <string name="recommend_story">Recommended Story</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="logout">Logout</string>
+    <string name="language">Language</string>
+    <string name="about_us">About Us</string>
+    <string name="profile">Profile</string>
+    <string name="about_1">This is our first mobile project, and we\'re super excited about it! We’ve put a lot of heart into it, and we really hope you enjoy using it as much as we enjoyed building it.</string>
+    <string name="about_2">Zone Lone is an app that helps you sleep better. You can listen to relaxing ambience tracks, enjoy short bedtime stories.</string>
+    <string name="made_with_passion_by_zk_lf"><![CDATA[Made with Passion by ZK & LF]]></string>
+    <string name="your_alarms">Your Alarms</string>
+    <string name="set_your_alarm">Set your alarm</string>
+    <string name="wake_up_alarm">Wake-up alarm</string>
+    <string name="delete">Delete</string>
+    <string name="your_dream">Your Dream</string>
+    <string name="write_your_dream">Write your dream…</string>
+    <string name="save">Save</string>
+    <string name="your_past_dreams">Your past dreams</string>
+    <string name="don_t_have_an_account_sign_up">Don\'t have an account? Sign up</string>
+    <string name="sign_in">Sign in</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="ambience">Ambience</string>
+    <string name="set_alarm">Set Alarm</string>
+    <string name="daily_stories">Daily Stories</string>
+    <string name="dream_journal">Dream Journal</string>
+    <string name="write_your_dreams_here">Write your dreams here</string>
+    <string name="recommended_ambience">Recommended Ambience</string>
+    <!--    <string name="title_activity_login">LoginActivity</string>-->
+    <!--    <string name="title_activity_register">RegisterActivity</string>-->
+    <!--    <string name="default_web_client_id">852847445262-51f64t4s33s7jeuc6uu07t6p8o905kvq.apps.googleusercontent.com</string>-->
+    <!--    <string name="title_activity_story_detail">StoryDetailActivity</string>-->
+    <!--    <string name="title_activity_story_category">StoryCategoryActivity</string>-->
+    <!--    <string name="title_activity_language">LanguageActivity</string>-->
+    <!--    <string name="title_activity_about_us">AboutUsActivity</string>-->
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="story">Cerita</string>
+    <string name="recommend_story">Rekomendasi Cerita</string>
+    <string name="next">Lanjut</string>
+    <string name="previous">Sebelum</string>
+    <string name="logout">Keluar</string>
+    <string name="language">Bahasa</string>
+    <string name="about_us">Tentang Kami</string>
+    <string name="profile">Profil</string>
+    <string name="about_1">Ini adalah proyek mobile pertama kami, dan kami sangat bersemangat tentang itu! Kami telah mencurahkan banyak usaha ke dalamnya, dan kami sangat berharap Anda menikmati menggunakannya seperti kami menikmati membangunnya.</string>
+    <string name="about_2">Zone Lone adalah aplikasi yang membantu Anda tidur lebih nyenyak. Anda dapat mendengarkan lagu-lagu suasana relaksasi, menikmati cerita pendek sebelum tidur.</string>
+    <string name="made_with_passion_by_zk_lf"><![CDATA[Dibuat dengan Penuh Semangat oleh ZK & LF]]></string>
+    <string name="your_alarms">Alarm Anda</string>
+    <string name="set_your_alarm">Atur alarm Anda</string>
+    <string name="wake_up_alarm">alarm bangun</string>
+    <string name="delete">Hapus</string>
+    <string name="your_dream">Mimpi Anda</string>
+    <string name="write_your_dream">Tuliskan mimpi Anda…</string>
+    <string name="save">Simpan</string>
+    <string name="your_past_dreams">Mimpi-mimpi Anda sebelumnya</string>
+    <string name="don_t_have_an_account_sign_up">Tidak punya akun? Daftar</string>
+    <string name="sign_in">Masuk</string>
+    <string name="password">Kata Sandi</string>
+    <string name="email">Email</string>
+    <string name="ambience">Suasana</string>
+    <string name="set_alarm">Atur Alarm</string>
+    <string name="daily_stories">Cerita Harian</string>
+    <string name="dream_journal">Jurnal Mimpi</string>
+    <string name="write_your_dreams_here">Tuliskan mimpi Anda di sini</string>
+    <string name="recommended_ambience">Suasana Rekomendasi</string>
+</resources>
